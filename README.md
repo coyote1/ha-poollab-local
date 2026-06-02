@@ -33,7 +33,7 @@ Lokale Bluetooth-Integration für den **PoolLab 1.0** Photometer von Water-i.d. 
 ### Via HACS (empfohlen)
 
 1. HACS öffnen → **Integrationen** → ⋮ → **Benutzerdefinierte Repositories**
-2. URL: `https://github.com/DEIN_USERNAME/poollab_local` — Kategorie: **Integration**
+2. URL: `https://github.com/coyote1/poollab_local` — Kategorie: **Integration**
 3. **PoolLab 1.0 Local BLE** suchen und installieren
 4. HA neu starten
 
