@@ -1,0 +1,45 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "PoolLab 1.0 einrichten",
+        "description": "Gefundene PoolLab-Geräte werden angezeigt. Falls keines gefunden wurde, bitte MAC-Adresse manuell eingeben.",
+        "data": {
+          "address": "Gerät / MAC-Adresse"
+        }
+      },
+      "bluetooth_confirm": {
+        "title": "PoolLab 1.0 gefunden",
+        "description": "PoolLab mit Adresse `{address}` wurde gefunden. Hinzufügen?"
+      }
+    },
+    "error": {
+      "invalid_mac": "Ungültige MAC-Adresse. Format: AA:BB:CC:DD:EE:FF"
+    },
+    "abort": {
+      "already_configured": "Dieses PoolLab-Gerät ist bereits eingerichtet."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Messwerte auswählen",
+        "description": "Wähle welche Parameter als Sensoren angelegt werden sollen.",
+        "data": {
+          "ph": "pH-Wert",
+          "free_chlorine": "Chlor (frei)",
+          "total_chlorine": "Gesamtchlor",
+          "total_alkalinity": "Alkalinität",
+          "cyanuric_acid": "Cyanursäure",
+          "calcium_hardness": "Kalziumhärte",
+          "total_hardness": "Gesamthärte",
+          "bromine": "Brom",
+          "active_oxygen": "Aktivsauerstoff (MPS)",
+          "hydrogen_peroxide": "Wasserstoffperoxid",
+          "urea": "Harnstoff",
+          "phmb": "PHMB"
+        }
+      }
+    }
+  }
+}
